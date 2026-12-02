@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My AI Assistant</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">Atlas</div>
+      <button class="new-chat" id="newChatBtn" type="button">New chat</button>
+
+      <nav class="nav" aria-label="Sections">
+        <button class="nav-item active" data-view="chat" type="button">Chat</button>
+        <button class="nav-item" data-view="memory" type="button">Memory</button>
+        <button class="nav-item" data-view="documents" type="button">Documents</button>
+        <button class="nav-item" data-view="career" type="button">Career</button>
+        <button class="nav-item" data-view="tasks" type="button">Tasks</button>
+        <button class="nav-item" data-view="settings" type="button">Settings</button>
+      </nav>
+
+      <div class="history-title">This session</div>
+      <ul class="history" id="history"></ul>
+
+      <div class="profile">
+        <div class="avatar" aria-hidden="true">G</div>
+        <div><strong>Guest</strong><br /><small>Sign-in is coming soon</small></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle sidebar">Menu</button>
+        <h1 id="viewTitle">Chat</h1>
+      </header>
+
+      <section class="view active" id="view-chat">
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="empty" id="empty">
+            <h2>What can I help with?</h2>
+            <p>Ask a question or describe a problem. Replies come from an AI model, so check important information before relying on it.</p>
+          </div>
+        </div>
+        <div class="error" id="error" role="alert" hidden></div>
+        <form class="composer" id="composer">
+          <textarea id="input" rows="1" placeholder="Message Atlas" maxlength="4000" aria-label="Message"></textarea>
+          <button type="submit" id="sendBtn">Send</button>
+        </form>
+      </section>
+
+      <section class="view" id="view-memory"><div class="planned"><h2>Memory</h2><p>Coming soon. This section isn't available yet.</p></div></section>
+      <section class="view" id="view-documents"><div class="planned"><h2>Documents</h2><p>Coming soon. This section isn't available yet.</p></div></section>
+      <section class="view" id="view-career"><div class="planned"><h2>Career</h2><p>Coming soon. This section isn't available yet.</p></div></section>
+      <section class="view" id="view-tasks"><div class="planned"><h2>Tasks</h2><p>Coming soon. This section isn't available yet.</p></div></section>
+      <section class="view" id="view-settings"><div class="planned"><h2>Settings</h2><p>Coming soon. This section isn't available yet.</p></div></section>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
